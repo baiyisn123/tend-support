@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tend — Is your Mac OK?</title>
+<meta name="description" content="Tend is a calm Mac health companion. Hover the menu bar icon and a quiet panel tells you, in plain words, whether your Mac is OK. 100% local, no account, zero network requests.">
+<meta property="og:title" content="Tend — Is your Mac OK?">
+<meta property="og:description" content="A calm glance at your Mac. Plain-language health verdicts, battery health, and a gentle weekly summary. One-time purchase on the Mac App Store.">
+<meta property="og:image" content="https://baiyisn123.github.io/tend-support/assets/hero.png">
+<meta property="og:url" content="https://baiyisn123.github.io/tend-support/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon-512.png">
+<style>
+:root{
+  --bg:#fbfcfd; --card:#ffffff; --ink:#1d2430; --muted:#5b6675; --faint:#8a93a0;
+  --line:rgba(29,36,48,.10); --mint:#82E8DD; --blue:#4B99F4; --panel:#1d2430;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0e1216; --card:#161c23; --ink:#e7eaee; --muted:#98a2ae; --faint:#6b7480; --line:rgba(231,234,238,.10); --panel:#10151b; }
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+a{color:inherit;text-decoration:none}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.mark{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+.mark img{width:28px;height:28px;border-radius:7px}
+nav .links{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+nav .links a:hover{color:var(--ink)}
+.hero{text-align:center;padding:64px 0 40px}
+.rings{width:72px;height:72px;margin:0 auto 28px;position:relative}
+.rings span{position:absolute;inset:0;border-radius:50%;border:2.5px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--mint),var(--blue)) border-box;animation:breathe 4.5s ease-in-out infinite alternate}
+.rings span:nth-child(2){inset:16px;animation-delay:.6s}
+.rings span:nth-child(3){inset:30px;animation-delay:1.2s}
+@keyframes breathe{from{transform:scale(1);opacity:.55}to{transform:scale(1.06);opacity:1}}
+@media (prefers-reduced-motion: reduce){.rings span{animation:none;opacity:.9}}
+h1{font-size:clamp(34px,6vw,52px);font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.sub{font-size:19px;color:var(--muted);max-width:560px;margin:16px auto 30px}
+.store{display:inline-block;background:var(--ink);color:var(--bg);font-size:15px;font-weight:500;padding:13px 26px;border-radius:999px;transition:transform .15s ease}
+.store:hover{transform:scale(1.03)}
+@media (prefers-color-scheme: dark){.store{background:#e7eaee;color:#0e1216}}
+.price{font-size:13px;color:var(--faint);margin-top:12px}
+.shot{margin:52px auto 0;max-width:400px}
+.shot img{width:100%;display:block;border-radius:14px;border:1px solid var(--line);background:#0b1017}
+section{padding:56px 0}
+h2{font-size:24px;font-weight:600;letter-spacing:-.01em;text-align:center;margin-bottom:8px}
+.lede{text-align:center;color:var(--muted);font-size:15px;max-width:540px;margin:0 auto 36px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.feat .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.feat h3{font-size:16px;font-weight:600;margin-bottom:6px}
+.feat p{font-size:14px;color:var(--muted)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:linear-gradient(135deg,var(--mint),var(--blue));margin-right:8px}
+.restraint{margin-top:40px;text-align:center;background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:22px 26px}
+.restraint p{font-size:14px;color:var(--muted)}
+.restraint b{color:var(--ink);font-weight:600}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gallery img{width:100%;display:block;border-radius:12px;border:1px solid var(--line)}
+@media (max-width:600px){.gallery{grid-template-columns:1fr}}
+.faq{max-width:640px;margin:0 auto}
+.faq div{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq div:last-child{border-bottom:none}
+.faq h3{font-size:15px;font-weight:600;margin-bottom:4px}
+.faq p{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;font-size:13px;color:var(--faint)}
+footer .links{display:flex;gap:18px}
+footer a:hover{color:var(--ink)}
+.cta-end{text-align:center;padding:24px 0 70px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <a class="mark" href="./"><img src="assets/icon-512.png" alt="Tend icon">Tend</a>
+  <span class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="press.html">Press</a></span>
+</nav>
+
+<header class="hero">
+  <div class="rings" aria-hidden="true"><span></span><span></span><span></span></div>
+  <h1>Is your Mac OK?</h1>
+  <p class="sub">Tend answers one question, calmly. Hover the menu bar icon and a quiet panel tells you — in plain words — whether everything is fine.</p>
+  <a class="store" href="https://apps.apple.com/app/id6776249167">Download on the Mac App Store</a>
+  <p class="price">$2.99 · one-time purchase · no subscription · macOS 14+</p>
+  <figure class="shot"><img src="assets/panel.png" alt="Tend panel showing the All Smooth verdict with CPU, memory, network, uptime and weekly summary"></figure>
+</header>
+
+<section>
+  <h2>The answer first. The numbers second.</h2>
+  <p class="lede">Most monitors drown you in charts. Most “cleaners” try to scare you. Tend just tells you, kindly, how your Mac is doing.</p>
+  <div class="feat">
+    <div class="card"><h3><span class="dot"></span>Plain-language verdicts</h3><p>“All Smooth.” “Working Hard.” “Memory Tight.” One glance, no mental math — details are right below when you want them.</p></div>
+    <div class="card"><h3><span class="dot"></span>Battery health, surfaced</h3><p>Cycle count and capacity — the wellbeing data macOS buries three menus deep — shown as a friendly verdict.</p></div>
+    <div class="card"><h3><span class="dot"></span>100% private</h3><p>Zero network requests. No analytics, no tracking, no account. Every metric is read locally and never leaves your Mac.</p></div>
+    <div class="card"><h3><span class="dot"></span>Calm by default</h3><p>Gentle opt-in alerts with cooldowns, a soft night appearance, a weekly wellbeing summary. It never nags.</p></div>
+  </div>
+  <div class="restraint"><p><b>Deliberately left out:</b> process lists, GPU gauges, cleanup “boosters”, widgets. Tend answers one question and protects that line — the restraint is the feature.</p></div>
+</section>
+
+<section>
+  <h2>A quiet companion, end to end</h2>
+  <p class="lede">From the first launch to the daily glance, everything speaks human.</p>
+  <div class="gallery">
+    <img src="assets/insight.png" alt="Tend card expanded showing now, average and peak insights">
+    <img src="assets/welcome.png" alt="Tend welcome window explaining the privacy-first design">
+  </div>
+</section>
+
+<section>
+  <h2>Questions, answered</h2>
+  <div class="faq">
+    <div><h3>Where does Tend live?</h3><p>In the menu bar (top-right of your screen), not the Dock. Hover the breathing-rings icon and the panel drops down.</p></div>
+    <div><h3>Does it upload anything?</h3><p>No. Tend makes no network requests at all — your data never leaves your Mac. See the <a href="privacy.html" style="text-decoration:underline">privacy policy</a>.</p></div>
+    <div><h3>Is it a subscription?</h3><p>No. One purchase on the Mac App Store, yours for good.</p></div>
+    <div><h3>What does it need?</h3><p>macOS 14 (Sonoma) or later. Universal — Apple silicon and Intel.</p></div>
+  </div>
+</section>
+
+<div class="cta-end">
+  <a class="store" href="https://apps.apple.com/app/id6776249167">Get Tend on the Mac App Store</a>
+  <p class="price">Made by an indie developer · <a href="mailto:sllbailuo@outlook.com" style="text-decoration:underline">sllbailuo@outlook.com</a></p>
+</div>
+
+<footer>
+  <span>© 2026 Tend · Bailuo</span>
+  <span class="links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="press.html">Press kit</a><a href="mailto:sllbailuo@outlook.com">Email</a></span>
+</footer>
+
+</div>
+</body>
+</html>
